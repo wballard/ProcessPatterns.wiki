@@ -1,0 +1,20 @@
+# Imact
+The whole reason for a project is to generate impact. But 
+what does that really mean?
+
+# Problem
+How do you really know that the thing your are donig -- is
+in fact making the difference you desire?
+
+# Solution
+
+# Impact
+Which is almost a meta-impact. When you decide in advance how you will
+measure what you will do, you can know, statistically, if you are headed
+in the right direction. 
+
+Never mistake the measurement of the impact, for the impact itself. At their best
+metrics are useful to indicate a direction, and to provide feedback
+
+Without the guidance of measure, you are limited to human language, rhetoric,
+or at the limit outright sophistry to describe and refine your process. 

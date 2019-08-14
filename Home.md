@@ -5,6 +5,8 @@ software development process, let's try something different.
 
 Let's have a pattern catalog.
 
+To be clear, these are patterns that apply to software development.
+
 Each of these patterns can be considered stand-alone, but are intended
 to be an interlocking, mutually supporting _pattern language_.
 

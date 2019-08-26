@@ -3,7 +3,7 @@ The whole reason for a project is to generate impact. But
 what does that really mean?
 
 ## Problem
-How do you really know that the thing your are donig -- is
+How do you really know that the thing your are doing -- is
 in fact making the difference you desire?
 
 ## Solution
@@ -30,6 +30,6 @@ or at the limit outright sophistry to describe and refine your process.
 >
 > Pick a different project.
 
-> Is being [Done](./Done) by the deadline a metric?
+> Is being [Done](./Done.md) by the deadline a metric?
 >
-> 99% no. Learn about [No Deadlines](./No Deadlines).
+> 99% no. Learn about [No Deadlines](./No Deadlines.md).
